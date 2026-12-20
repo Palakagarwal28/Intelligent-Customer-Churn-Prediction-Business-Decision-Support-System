@@ -1,0 +1,19 @@
+# Core data science & ML
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+scipy>=1.13.0
+joblib>=1.4.0
+
+# Visualization
+matplotlib>=3.9.0
+seaborn>=0.13.0
+
+# Interactive decision support app
+streamlit>=1.38.0
+
+# Notebooks (optional for re-executing notebooks)
+jupyterlab>=4.2.0
+nbformat>=5.10.0
+nbconvert>=7.16.0
+ipykernel>=6.29.0

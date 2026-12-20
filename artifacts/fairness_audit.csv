@@ -1,0 +1,8 @@
+group,subgroup,n_samples,actual_churn_rate,predicted_positive_rate,precision,recall_tpr,fpr,f1,roc_auc
+gender,Female,687,0.2809,0.5488,0.4642,0.9067,0.4089,0.614,0.8481
+gender,Male,722,0.2507,0.5526,0.411,0.9061,0.4344,0.5655,0.8472
+SeniorCitizen,Non-Senior (0),1187,0.2325,0.5046,0.4073,0.8841,0.3897,0.5577,0.8499
+SeniorCitizen,Senior (1),222,0.4414,0.7973,0.5367,0.9694,0.6613,0.6909,0.7821
+Contract,Month-to-month,773,0.4256,0.8784,0.4639,0.9574,0.8198,0.625,0.7538
+Contract,One year,300,0.12,0.2633,0.3038,0.6667,0.2083,0.4174,0.7657
+Contract,Two year,336,0.0268,0.0536,0.0,0.0,0.055,0.0,0.7389

@@ -1,0 +1,145 @@
+{
+  "shape_raw": [
+    7043,
+    21
+  ],
+  "columns": [
+    "customerID",
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges",
+    "Churn"
+  ],
+  "dtypes_raw": {
+    "customerID": "str",
+    "gender": "str",
+    "SeniorCitizen": "int64",
+    "Partner": "str",
+    "Dependents": "str",
+    "tenure": "int64",
+    "PhoneService": "str",
+    "MultipleLines": "str",
+    "InternetService": "str",
+    "OnlineSecurity": "str",
+    "OnlineBackup": "str",
+    "DeviceProtection": "str",
+    "TechSupport": "str",
+    "StreamingTV": "str",
+    "StreamingMovies": "str",
+    "Contract": "str",
+    "PaperlessBilling": "str",
+    "PaymentMethod": "str",
+    "MonthlyCharges": "float64",
+    "TotalCharges": "str",
+    "Churn": "str"
+  },
+  "unique_customer_ids": 7043,
+  "missing_values_literal_null": {},
+  "blank_total_charges_count": 11,
+  "blank_total_charges_all_tenure_zero": true,
+  "blank_total_charges_customer_ids": [
+    "4472-LVYGI",
+    "3115-CZMZD",
+    "5709-LVOEQ",
+    "4367-NUYAO",
+    "1371-DWPAZ",
+    "7644-OMVMY",
+    "3213-VVOLG",
+    "2520-SGTTA",
+    "2923-ARZLG",
+    "4075-WKNIU",
+    "2775-SEFEE"
+  ],
+  "blank_total_charges_churn_counts": {
+    "No": 11
+  },
+  "exact_duplicate_rows": 0,
+  "non_id_duplicate_rows_incl_target": 22,
+  "non_id_duplicate_rows_features_only": 40,
+  "category_inconsistencies": {
+    "phone_service_mismatch": 0,
+    "internet_service_mismatch": 0
+  },
+  "invalid_values": {
+    "negative_tenure": 0,
+    "non_positive_monthly_charges": 0,
+    "negative_total_charges": 0
+  },
+  "iqr_outliers": {
+    "tenure": {
+      "q1": 9.0,
+      "q3": 55.0,
+      "iqr": 46.0,
+      "lower_fence": -60.0,
+      "upper_fence": 124.0,
+      "outlier_count": 0,
+      "min": 0.0,
+      "max": 72.0
+    },
+    "MonthlyCharges": {
+      "q1": 35.5,
+      "q3": 89.85,
+      "iqr": 54.35,
+      "lower_fence": -46.02,
+      "upper_fence": 171.38,
+      "outlier_count": 0,
+      "min": 18.25,
+      "max": 118.75
+    },
+    "TotalCharges": {
+      "q1": 401.45,
+      "q3": 3794.74,
+      "iqr": 3393.29,
+      "lower_fence": -4688.48,
+      "upper_fence": 8884.67,
+      "outlier_count": 0,
+      "min": 18.8,
+      "max": 8684.8
+    }
+  },
+  "target_distribution": {
+    "No": 5174,
+    "Yes": 1869,
+    "churn_rate": 0.2654,
+    "imbalance_ratio_no_to_yes": 2.77
+  },
+  "redundant_categories_found": {
+    "MultipleLines": 682,
+    "OnlineSecurity": 1526,
+    "OnlineBackup": 1526,
+    "DeviceProtection": 1526,
+    "TechSupport": 1526,
+    "StreamingTV": 1526,
+    "StreamingMovies": 1526
+  },
+  "preprocessing_decisions": [
+    "Strip whitespace from string columns and convert TotalCharges to float64.",
+    "Impute 11 blank TotalCharges values with 0.0 because all 11 rows have tenure == 0 (newly signed customers not yet billed for a full cycle).",
+    "Retain the 22 duplicate feature+target rows (excluding customerID) because they belong to distinct customerIDs on identical basic plans (e.g., tenure=1, phone-only); removing them would distort true base-rate frequency.",
+    "Harmonize 'No internet service' -> 'No' across 6 internet add-on columns and 'No phone service' -> 'No' in MultipleLines to remove redundant dummy columns, while keeping InternetService and PhoneService explicitly.",
+    "Preserve all valid numeric values (zero IQR outliers detected).",
+    "Drop customerID before modeling (non-predictive unique identifier) and map Churn ('No'->0, 'Yes'->1) as binary target."
+  ],
+  "raw_file_sha256": "88be4b93fbe0cc83421af1c503794c97c342eca914c1576db7c276e61d61358a",
+  "shape_cleaned": [
+    7043,
+    21
+  ],
+  "missing_after_cleaning": 0
+}

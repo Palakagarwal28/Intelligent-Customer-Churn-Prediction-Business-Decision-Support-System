@@ -1,0 +1,166 @@
+{
+  "n_rows": 7043,
+  "overall_churn_rate_pct": 26.54,
+  "monthly_charges_median_stay": 64.43,
+  "monthly_charges_median_churn": 79.65,
+  "tenure_median_stay": 38.0,
+  "tenure_median_churn": 10.0,
+  "contract_churn": [
+    {
+      "Contract": "Month-to-month",
+      "total": 3875,
+      "churned": 1655,
+      "churn_rate": 0.4270967741935484,
+      "churn_pct": 42.71
+    },
+    {
+      "Contract": "One year",
+      "total": 1473,
+      "churned": 166,
+      "churn_rate": 0.11269517990495587,
+      "churn_pct": 11.27
+    },
+    {
+      "Contract": "Two year",
+      "total": 1695,
+      "churned": 48,
+      "churn_rate": 0.02831858407079646,
+      "churn_pct": 2.83
+    }
+  ],
+  "payment_churn": [
+    {
+      "PaymentMethod": "Bank transfer (automatic)",
+      "total": 1544,
+      "churned": 258,
+      "churn_rate": 0.16709844559585493,
+      "churn_pct": 16.71
+    },
+    {
+      "PaymentMethod": "Credit card (automatic)",
+      "total": 1522,
+      "churned": 232,
+      "churn_rate": 0.15243101182654403,
+      "churn_pct": 15.24
+    },
+    {
+      "PaymentMethod": "Electronic check",
+      "total": 2365,
+      "churned": 1071,
+      "churn_rate": 0.4528541226215645,
+      "churn_pct": 45.29
+    },
+    {
+      "PaymentMethod": "Mailed check",
+      "total": 1612,
+      "churned": 308,
+      "churn_rate": 0.19106699751861042,
+      "churn_pct": 19.11
+    }
+  ],
+  "internet_churn": [
+    {
+      "InternetService": "DSL",
+      "total": 2421,
+      "churned": 459,
+      "churn_rate": 0.1895910780669145,
+      "churn_pct": 18.96
+    },
+    {
+      "InternetService": "Fiber optic",
+      "total": 3096,
+      "churned": 1297,
+      "churn_rate": 0.4189276485788114,
+      "churn_pct": 41.89
+    },
+    {
+      "InternetService": "No",
+      "total": 1526,
+      "churned": 113,
+      "churn_rate": 0.07404980340760157,
+      "churn_pct": 7.4
+    }
+  ],
+  "tenure_group_churn": [
+    {
+      "tenure_group": "0-6m",
+      "total": 1481,
+      "churned": 784,
+      "churn_rate": 0.5293720459149224,
+      "churn_pct": 52.94
+    },
+    {
+      "tenure_group": "7-12m",
+      "total": 705,
+      "churned": 253,
+      "churn_rate": 0.3588652482269504,
+      "churn_pct": 35.89
+    },
+    {
+      "tenure_group": "13-24m",
+      "total": 1024,
+      "churned": 294,
+      "churn_rate": 0.287109375,
+      "churn_pct": 28.71
+    },
+    {
+      "tenure_group": "25-48m",
+      "total": 1594,
+      "churned": 325,
+      "churn_rate": 0.2038895859473024,
+      "churn_pct": 20.39
+    },
+    {
+      "tenure_group": "49-72m",
+      "total": 2239,
+      "churned": 213,
+      "churn_rate": 0.09513175524787852,
+      "churn_pct": 9.51
+    }
+  ],
+  "senior_churn": [
+    {
+      "SeniorLabel": "Non-Senior",
+      "total": 5901,
+      "churned": 1393,
+      "churn_rate": 0.23606168446026096,
+      "churn_pct": 23.61
+    },
+    {
+      "SeniorLabel": "Senior",
+      "total": 1142,
+      "churned": 476,
+      "churn_rate": 0.4168126094570928,
+      "churn_pct": 41.68
+    }
+  ],
+  "gender_churn": [
+    {
+      "gender": "Female",
+      "total": 3488,
+      "churned": 939,
+      "churn_rate": 0.26920871559633025,
+      "churn_pct": 26.92
+    },
+    {
+      "gender": "Male",
+      "total": 3555,
+      "churned": 930,
+      "churn_rate": 0.2616033755274262,
+      "churn_pct": 26.16
+    }
+  ],
+  "high_risk_segments": {
+    "mtm_tenure_0_6m": {
+      "count": 1413,
+      "churn_pct": 55.2
+    },
+    "fiber_no_security_no_support": {
+      "count": 1765,
+      "churn_pct": 55.01
+    }
+  },
+  "avg_revenue_at_risk_monthly_usd": 139130.85,
+  "total_monthly_revenue_usd": 456116.6,
+  "revenue_churn_share_pct": 30.5
+}
