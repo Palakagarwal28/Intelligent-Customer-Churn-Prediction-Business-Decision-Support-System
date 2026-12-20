@@ -81,8 +81,6 @@ Task-1/
 │   ├── eda_summary.json                           # Verified segment statistics
 │   └── MODEL_EVALUATION_AND_INSIGHTS.md           # Full written evaluation & 7 business insights
 ├── app.py                                         # Interactive Streamlit Decision Support App
-├── VIDEO_SCRIPT.md                                # 5–10 min bullet outline for video
-├── PRESENTATION_SCRIPT.md                         # Word-for-word 7.5–8 min presentation script
 ├── requirements.txt                               # Python dependencies
 ├── .gitignore
 └── README.md

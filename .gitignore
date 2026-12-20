@@ -14,6 +14,10 @@ env/
 *.key
 *.pem
 
+# Local presentation scripts (kept locally, excluded from GitHub)
+VIDEO_SCRIPT.md
+PRESENTATION_SCRIPT.md
+
 # OS / editor
 .DS_Store
 Thumbs.db
